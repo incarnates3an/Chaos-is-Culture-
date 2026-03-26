@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Chaos is Culture — Premium clothing brand representing identity, boldness, and modern street luxury.">
+    <meta name="keywords" content="Chaos is Culture, luxury clothing, streetwear, hoodies, formal wear, fashion brand">
+    <meta name="author" content="Chaos is Culture">
+    <title>Chaos is Culture — Wear the Culture. Become the Chaos.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Outfit:wght@200;300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ═══════════════════ LOADER ═══════════════════ -->
+    <div id="loader">
+        <div class="loader-inner">
+            <div class="loader-line"></div>
+            <div class="loader-brand">CHAOS IS CULTURE</div>
+            <div class="loader-sub">Loading Experience</div>
+            <div class="loader-line"></div>
+        </div>
+    </div>
+
+    <!-- ═══════════════════ CURSOR ═══════════════════ -->
+    <div class="custom-cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- ═══════════════════ NAVBAR ═══════════════════ -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-chaos">CHAOS</span>
+                <span class="logo-sep">is</span>
+                <span class="logo-culture">CULTURE</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#hero" class="nav-link active" data-text="Home">Home</a></li>
+                <li><a href="#shop" class="nav-link" data-text="Shop">Shop</a></li>
+                <li><a href="#collections" class="nav-link" data-text="Collections">Collections</a></li>
+                <li><a href="#about" class="nav-link" data-text="About">About</a></li>
+                <li><a href="#contact" class="nav-link" data-text="Contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="cart-btn" id="cartBtn">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="hamburger" id="hamburger">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════ MOBILE MENU ═══════════════════ -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-inner">
+            <a href="#hero" class="mobile-link">Home</a>
+            <a href="#shop" class="mobile-link">Shop</a>
+            <a href="#collections" class="mobile-link">Collections</a>
+            <a href="#about" class="mobile-link">About</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+        </div>
+    </div>
+
+    <!-- ═══════════════════ HERO ═══════════════════ -->
+    <section id="hero">
+        <canvas id="heroCanvas"></canvas>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-eyebrow reveal-up">EST. 2024 — PREMIUM STREETWEAR</div>
+            <h1 class="hero-title">
+                <span class="title-line reveal-up" style="--delay: 0.2s">
+                    <span class="title-word chaos-word">Chaos</span>
+                </span>
+                <span class="title-line reveal-up" style="--delay: 0.4s">
+                    <span class="title-word is-word">is</span>
+                </span>
+                <span class="title-line reveal-up" style="--delay: 0.6s">
+                    <span class="title-word culture-word">Culture</span>
+                </span>
+            </h1>
+            <p class="hero-slogan reveal-up" style="--delay: 0.9s">Wear the Culture. Become the Chaos.</p>
+            <div class="hero-cta reveal-up" style="--delay: 1.1s">
+                <a href="#shop" class="btn btn-primary">
+                    <span>Explore Collection</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#about" class="btn btn-outline">Our Story</a>
+            </div>
+        </div>
+        <div class="scroll-indicator reveal-up" style="--delay: 1.5s">
+            <div class="scroll-line"></div>
+            <span>Scroll</span>
+        </div>
+        <div class="hero-marquee">
+            <div class="marquee-track">
+                <span>CHAOS IS CULTURE ✦ WEAR THE CULTURE ✦ BECOME THE CHAOS ✦ PREMIUM STREETWEAR ✦ CHAOS IS CULTURE ✦ WEAR THE CULTURE ✦ BECOME THE CHAOS ✦ PREMIUM STREETWEAR ✦ CHAOS IS CULTURE ✦ WEAR THE CULTURE ✦ BECOME THE CHAOS ✦ PREMIUM STREETWEAR ✦</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ SHOP ═══════════════════ -->
+    <section id="shop">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag reveal-up">// 001</span>
+                <h2 class="section-title reveal-up" style="--delay: 0.1s">The Shop</h2>
+                <p class="section-subtitle reveal-up" style="--delay: 0.2s">Curated pieces for the culture</p>
+                <div class="gold-line reveal-up" style="--delay: 0.3s"></div>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="shop-filters reveal-up" style="--delay: 0.3s">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="formal">Formal</button>
+                <button class="filter-btn" data-filter="hoodies">Hoodies</button>
+                <button class="filter-btn" data-filter="essentials">Essentials</button>
+            </div>
+
+            <!-- Product Grid -->
+            <div class="product-grid">
+
+                <!-- Sovereign Pleat Trouser — Noir -->
+                <div class="product-card reveal-up" data-category="formal" style="--delay: 0.1s">
+                    <div class="product-image has-real-image">
+                        <img src="formal-noir.jpg" alt="Sovereign Pleat Trouser — Noir" class="product-img primary">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                        <span class="product-badge">New</span>
+                        <span class="product-color-tag">Noir</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">FORMAL / MEN</div>
+                        <h3 class="product-name">Sovereign Pleat Trouser — Noir</h3>
+                        <div class="product-price">$30.00</div>
+                        <button class="add-to-cart-btn" data-name="Sovereign Pleat Trouser — Noir" data-price="30">
+                            <span>Add to Cart</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Sovereign Pleat Trouser — Cognac -->
+                <div class="product-card reveal-up" data-category="formal" style="--delay: 0.15s">
+                    <div class="product-image has-real-image">
+                        <img src="formal-cognac.jpg" alt="Sovereign Pleat Trouser — Cognac" class="product-img primary">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                        <span class="product-color-tag">Cognac</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">FORMAL / MEN</div>
+                        <h3 class="product-name">Sovereign Pleat Trouser — Cognac</h3>
+                        <div class="product-price">$30.00</div>
+                        <button class="add-to-cart-btn" data-name="Sovereign Pleat Trouser — Cognac" data-price="30">
+                            <span>Add to Cart</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Sovereign Pleat Trouser — Slate -->
+                <div class="product-card reveal-up" data-category="formal" style="--delay: 0.2s">
+                    <div class="product-image has-real-image">
+                        <img src="formal-slate.jpg" alt="Sovereign Pleat Trouser — Slate" class="product-img primary">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                        <span class="product-color-tag">Slate</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">FORMAL / MEN</div>
+                        <h3 class="product-name">Sovereign Pleat Trouser — Slate</h3>
+                        <div class="product-price">$30.00</div>
+                        <button class="add-to-cart-btn" data-name="Sovereign Pleat Trouser — Slate" data-price="30">
+                            <span>Add to Cart</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Sovereign Pleat Trouser — Forest -->
+                <div class="product-card reveal-up" data-category="formal" style="--delay: 0.25s">
+                    <div class="product-image has-real-image">
+                        <img src="formal-forest.jpg" alt="Sovereign Pleat Trouser — Forest" class="product-img primary">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                        <span class="product-color-tag">Forest</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">FORMAL / MEN</div>
+                        <h3 class="product-name">Sovereign Pleat Trouser — Forest</h3>
+                        <div class="product-price">$30.00</div>
+                        <button class="add-to-cart-btn" data-name="Sovereign Pleat Trouser — Forest" data-price="30">
+                            <span>Add to Cart</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Monarch Cropped Suit — Onyx -->
+                <div class="product-card reveal-up" data-category="formal" style="--delay: 0.3s">
+                    <div class="product-image has-real-image">
+                        <img src="suit-onyx.jpg" alt="The Monarch Cropped Suit — Onyx" class="product-img primary">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                        <span class="product-badge hot">Premium</span>
+                        <span class="product-color-tag">Onyx</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">FORMAL / MEN — SUIT</div>
+                        <h3 class="product-name">The Monarch Suit — Onyx</h3>
+                        <div class="product-price">$80.00</div>
+                        <button class="add-to-cart-btn" data-name="The Monarch Suit — Onyx" data-price="80">
+                            <span>Add to Cart</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Monarch Cropped Suit — Ivory -->
+                <div class="product-card reveal-up" data-category="formal" style="--delay: 0.35s">
+                    <div class="product-image has-real-image">
+                        <img src="suit-ivory.jpg" alt="The Monarch Cropped Suit — Ivory" class="product-img primary">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                        <span class="product-color-tag">Ivory</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">FORMAL / MEN — SUIT</div>
+                        <h3 class="product-name">The Monarch Suit — Ivory</h3>
+                        <div class="product-price">$80.00</div>
+                        <button class="add-to-cart-btn" data-name="The Monarch Suit — Ivory" data-price="80">
+                            <span>Add to Cart</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Monarch Cropped Suit — Emerald -->
+                <div class="product-card reveal-up" data-category="formal" style="--delay: 0.4s">
+                    <div class="product-image has-real-image">
+                        <img src="suit-emerald.jpg" alt="The Monarch Cropped Suit — Emerald" class="product-img primary">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                        <span class="product-badge">New</span>
+                        <span class="product-color-tag">Emerald</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">FORMAL / MEN — SUIT</div>
+                        <h3 class="product-name">The Monarch Suit — Emerald</h3>
+                        <div class="product-price">$80.00</div>
+                        <button class="add-to-cart-btn" data-name="The Monarch Suit — Emerald" data-price="80">
+                            <span>Add to Cart</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Monarch Cropped Suit — Camel -->
+                <div class="product-card reveal-up" data-category="formal" style="--delay: 0.45s">
+                    <div class="product-image has-real-image">
+                        <img src="suit-camel.jpg" alt="The Monarch Cropped Suit — Camel" class="product-img primary">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                        <span class="product-color-tag">Camel</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">FORMAL / MEN — SUIT</div>
+                        <h3 class="product-name">The Monarch Suit — Camel</h3>
+                        <div class="product-price">$80.00</div>
+                        <button class="add-to-cart-btn" data-name="The Monarch Suit — Camel" data-price="80">
+                            <span>Add to Cart</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- The Empress Cape Suit — Noir -->
+                <div class="product-card reveal-up" data-category="formal" style="--delay: 0.1s">
+                    <div class="product-image has-real-image">
+                        <img src="wsuit-noir.jpg" alt="The Empress Cape Suit — Noir" class="product-img primary">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                        <span class="product-badge hot">Premium</span>
+                        <span class="product-color-tag">Noir</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">FORMAL / WOMEN — SUIT</div>
+                        <h3 class="product-name">The Empress Suit — Noir</h3>
+                        <div class="product-price">$80.00</div>
+                        <button class="add-to-cart-btn" data-name="The Empress Suit — Noir" data-price="80">
+                            <span>Add to Cart</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- The Empress Cape Suit — Dove -->
+                <div class="product-card reveal-up" data-category="formal" style="--delay: 0.15s">
+                    <div class="product-image has-real-image">
+                        <img src="wsuit-dove.jpg" alt="The Empress Cape Suit — Dove" class="product-img primary">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                        <span class="product-color-tag">Dove</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">FORMAL / WOMEN — SUIT</div>
+                        <h3 class="product-name">The Empress Suit — Dove</h3>
+                        <div class="product-price">$80.00</div>
+                        <button class="add-to-cart-btn" data-name="The Empress Suit — Dove" data-price="80">
+                            <span>Add to Cart</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- The Empress Cape Suit — Plum -->
+                <div class="product-card reveal-up" data-category="formal" style="--delay: 0.2s">
+                    <div class="product-image has-real-image">
+                        <img src="wsuit-plum.jpg" alt="The Empress Cape Suit — Plum" class="product-img primary">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                        <span class="product-badge">New</span>
+                        <span class="product-color-tag">Plum</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">FORMAL / WOMEN — SUIT</div>
+                        <h3 class="product-name">The Empress Suit — Plum</h3>
+                        <div class="product-price">$80.00</div>
+                        <button class="add-to-cart-btn" data-name="The Empress Suit — Plum" data-price="80">
+                            <span>Add to Cart</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- The Empress Cape Suit — Sage -->
+                <div class="product-card reveal-up" data-category="formal" style="--delay: 0.25s">
+                    <div class="product-image has-real-image">
+                        <img src="wsuit-sage.jpg" alt="The Empress Cape Suit — Sage" class="product-img primary">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                        <span class="product-color-tag">Sage</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">FORMAL / WOMEN — SUIT</div>
+                        <h3 class="product-name">The Empress Suit — Sage</h3>
+                        <div class="product-price">$80.00</div>
+                        <button class="add-to-cart-btn" data-name="The Empress Suit — Sage" data-price="80">
+                            <span>Add to Cart</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- The Empress Cape Suit — Mocha -->
+                <div class="product-card reveal-up" data-category="formal" style="--delay: 0.3s">
+                    <div class="product-image has-real-image">
+                        <img src="wsuit-mocha.jpg" alt="The Empress Cape Suit — Mocha" class="product-img primary">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                        <span class="product-color-tag">Mocha</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">FORMAL / WOMEN — SUIT</div>
+                        <h3 class="product-name">The Empress Suit — Mocha</h3>
+                        <div class="product-price">$80.00</div>
+                        <button class="add-to-cart-btn" data-name="The Empress Suit — Mocha" data-price="80">
+                            <span>Add to Cart</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- The Dominion Blazer Suit — Noir -->
+                <div class="product-card reveal-up" data-category="formal" style="--delay: 0.1s">
+                    <div class="product-image has-real-image">
+                        <img src="wblz-noir.jpg" alt="The Dominion Blazer Suit — Noir" class="product-img primary">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                        <span class="product-badge">Bestseller</span>
+                        <span class="product-color-tag">Noir</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">FORMAL / WOMEN — BLAZER</div>
+                        <h3 class="product-name">The Dominion Suit — Noir</h3>
+                        <div class="product-price">$60.00</div>
+                        <button class="add-to-cart-btn" data-name="The Dominion Suit — Noir" data-price="60">
+                            <span>Add to Cart</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- The Dominion Blazer Suit — Pearl -->
+                <div class="product-card reveal-up" data-category="formal" style="--delay: 0.15s">
+                    <div class="product-image has-real-image">
+                        <img src="wblz-pearl.jpg" alt="The Dominion Blazer Suit — Pearl" class="product-img primary">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                        <span class="product-color-tag">Pearl</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">FORMAL / WOMEN — BLAZER</div>
+                        <h3 class="product-name">The Dominion Suit — Pearl</h3>
+                        <div class="product-price">$60.00</div>
+                        <button class="add-to-cart-btn" data-name="The Dominion Suit — Pearl" data-price="60">
+                            <span>Add to Cart</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- The Dominion Blazer Suit — Emerald -->
+                <div class="product-card reveal-up" data-category="formal" style="--delay: 0.2s">
+                    <div class="product-image has-real-image">
+                        <img src="wblz-emerald.jpg" alt="The Dominion Blazer Suit — Emerald" class="product-img primary">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                        <span class="product-badge">New</span>
+                        <span class="product-color-tag">Emerald</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">FORMAL / WOMEN — BLAZER</div>
+                        <h3 class="product-name">The Dominion Suit — Emerald</h3>
+                        <div class="product-price">$60.00</div>
+                        <button class="add-to-cart-btn" data-name="The Dominion Suit — Emerald" data-price="60">
+                            <span>Add to Cart</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- The Dominion Blazer Suit — Espresso -->
+                <div class="product-card reveal-up" data-category="formal" style="--delay: 0.25s">
+                    <div class="product-image has-real-image">
+                        <img src="wblz-espresso.jpg" alt="The Dominion Blazer Suit — Espresso" class="product-img primary">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                        <span class="product-color-tag">Espresso</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">FORMAL / WOMEN — BLAZER</div>
+                        <h3 class="product-name">The Dominion Suit — Espresso</h3>
+                        <div class="product-price">$60.00</div>
+                        <button class="add-to-cart-btn" data-name="The Dominion Suit — Espresso" data-price="60">
+                            <span>Add to Cart</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- The Dominion Blazer Suit — Amethyst -->
+                <div class="product-card reveal-up" data-category="formal" style="--delay: 0.3s">
+                    <div class="product-image has-real-image">
+                        <img src="wblz-amethyst.jpg" alt="The Dominion Blazer Suit — Amethyst" class="product-img primary">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                        <span class="product-color-tag">Amethyst</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">FORMAL / WOMEN — BLAZER</div>
+                        <h3 class="product-name">The Dominion Suit — Amethyst</h3>
+                        <div class="product-price">$60.00</div>
+                        <button class="add-to-cart-btn" data-name="The Dominion Suit — Amethyst" data-price="60">
+                            <span>Add to Cart</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Culture in Motion Hoodie -->
+                <div class="product-card reveal-up" data-category="hoodies" style="--delay: 0.1s">
+                    <div class="product-image has-real-image">
+                        <img src="hoodie-culture-motion.jpg" alt="Culture in Motion Hoodie" class="product-img primary">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                        <span class="product-badge">Bestseller</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">HOODIES</div>
+                        <h3 class="product-name">Culture in Motion Hoodie</h3>
+                        <div class="product-price">$25.00</div>
+                        <button class="add-to-cart-btn" data-name="Culture in Motion Hoodie" data-price="25">
+                            <span>Add to Cart</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Incarnate Hoodie -->
+                <div class="product-card reveal-up" data-category="hoodies" style="--delay: 0.15s">
+                    <div class="product-image has-real-image">
+                        <img src="hoodie-incarnate.jpg" alt="Incarnate Hoodie" class="product-img primary">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                        <span class="product-badge hot">Limited</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">HOODIES</div>
+                        <h3 class="product-name">Incarnate Hoodie</h3>
+                        <div class="product-price">$25.00</div>
+                        <button class="add-to-cart-btn" data-name="Incarnate Hoodie" data-price="25">
+                            <span>Add to Cart</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Sacred Struggle Hoodie -->
+                <div class="product-card reveal-up" data-category="hoodies" style="--delay: 0.2s">
+                    <div class="product-image has-real-image">
+                        <img src="hoodie-sacred-struggle.jpg" alt="The Sacred Struggle Hoodie" class="product-img primary">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                        <span class="product-badge hot">Premium</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">HOODIES / LIMITED</div>
+                        <h3 class="product-name">The Sacred Struggle Hoodie</h3>
+                        <div class="product-price">$60.00</div>
+                        <button class="add-to-cart-btn" data-name="The Sacred Struggle Hoodie" data-price="60">
+                            <span>Add to Cart</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Sweat Pants — Black -->
+                <div class="product-card reveal-up" data-category="essentials" style="--delay: 0.1s">
+                    <div class="product-image has-real-image">
+                        <img src="sweatpants-black.jpg" alt="Chaos is Culture Sweat Pants — Black" class="product-img primary">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                        <span class="product-badge">New</span>
+                        <span class="product-color-tag">Black</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">ESSENTIALS / SWEATPANTS</div>
+                        <h3 class="product-name">CiC Sweat Pants — Black</h3>
+                        <div class="product-price">$20.00</div>
+                        <button class="add-to-cart-btn" data-name="CiC Sweat Pants — Black" data-price="20">
+                            <span>Add to Cart</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Sweat Pants — White -->
+                <div class="product-card reveal-up" data-category="essentials" style="--delay: 0.15s">
+                    <div class="product-image has-real-image">
+                        <img src="sweatpants-white.jpg" alt="Chaos is Culture Sweat Pants — White" class="product-img primary">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                        <span class="product-badge">New</span>
+                        <span class="product-color-tag">White</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">ESSENTIALS / SWEATPANTS</div>
+                        <h3 class="product-name">CiC Sweat Pants — White</h3>
+                        <div class="product-price">$20.00</div>
+                        <button class="add-to-cart-btn" data-name="CiC Sweat Pants — White" data-price="20">
+                            <span>Add to Cart</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- The Redeemed Tee — Charcoal -->
+                <div class="product-card reveal-up" data-category="essentials" style="--delay: 0.2s">
+                    <div class="product-image has-real-image">
+                        <img src="redeemed-charcoal.jpg" alt="The Redeemed Garment Tee — Charcoal" class="product-img primary">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                        <span class="product-badge">New</span>
+                        <span class="product-color-tag">Charcoal</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">GARMENT TEES</div>
+                        <h3 class="product-name">The Redeemed — Charcoal</h3>
+                        <div class="product-price">$15.00</div>
+                        <button class="add-to-cart-btn" data-name="The Redeemed Tee — Charcoal" data-price="15">
+                            <span>Add to Cart</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- The Redeemed Tee — Olive -->
+                <div class="product-card reveal-up" data-category="essentials" style="--delay: 0.25s">
+                    <div class="product-image has-real-image">
+                        <img src="redeemed-olive.jpg" alt="The Redeemed Garment Tee — Olive" class="product-img primary">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                        <span class="product-badge">New</span>
+                        <span class="product-color-tag">Olive</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">GARMENT TEES</div>
+                        <h3 class="product-name">The Redeemed — Olive</h3>
+                        <div class="product-price">$15.00</div>
+                        <button class="add-to-cart-btn" data-name="The Redeemed Tee — Olive" data-price="15">
+                            <span>Add to Cart</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Pretty Havoc Crop Top -->
+                <div class="product-card reveal-up" data-category="essentials" style="--delay: 0.3s">
+                    <div class="product-image has-real-image">
+                        <img src="croptop-pretty-havoc.jpg" alt="Pretty Havoc Crop Top" class="product-img primary">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                        <span class="product-badge hot">Hot</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">ESSENTIALS / WOMEN</div>
+                        <h3 class="product-name">Pretty Havoc Crop Top</h3>
+                        <div class="product-price">$12.00</div>
+                        <button class="add-to-cart-btn" data-name="Pretty Havoc Crop Top" data-price="12">
+                            <span>Add to Cart</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ PARALLAX DIVIDER ═══════════════════ -->
+    <section class="parallax-divider">
+        <div class="parallax-text">
+            <span class="parallax-word reveal-up">WEAR</span>
+            <span class="parallax-word reveal-up gold" style="--delay: 0.15s">THE</span>
+            <span class="parallax-word reveal-up" style="--delay: 0.3s">CULTURE</span>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ COLLECTIONS ═══════════════════ -->
+    <section id="collections">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag reveal-up">// 002</span>
+                <h2 class="section-title reveal-up" style="--delay: 0.1s">Collections</h2>
+                <p class="section-subtitle reveal-up" style="--delay: 0.2s">Explore our curated lines</p>
+                <div class="gold-line reveal-up" style="--delay: 0.3s"></div>
+            </div>
+
+            <div class="collections-grid">
+                <div class="collection-card reveal-up" style="--delay: 0.1s">
+                    <div class="collection-bg formal-bg"></div>
+                    <div class="collection-content">
+                        <span class="collection-number">01</span>
+                        <h3 class="collection-title">Formal Wear</h3>
+                        <p class="collection-desc">Refined silhouettes for the modern professional</p>
+                        <a href="#shop" class="collection-link">
+                            <span>View Collection</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="collection-card reveal-up" style="--delay: 0.2s">
+                    <div class="collection-bg hoodies-bg"></div>
+                    <div class="collection-content">
+                        <span class="collection-number">02</span>
+                        <h3 class="collection-title">Hoodies</h3>
+                        <p class="collection-desc">Comfort meets chaos in every stitch</p>
+                        <a href="#shop" class="collection-link">
+                            <span>View Collection</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="collection-card large reveal-up" style="--delay: 0.3s">
+                    <div class="collection-bg essentials-bg"></div>
+                    <div class="collection-content">
+                        <span class="collection-number">03</span>
+                        <h3 class="collection-title">Essentials</h3>
+                        <p class="collection-desc">Everyday pieces with extraordinary presence</p>
+                        <a href="#shop" class="collection-link">
+                            <span>View Collection</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ ABOUT ═══════════════════ -->
+    <section id="about">
+        <div class="section-container">
+            <div class="about-grid">
+                <div class="about-left">
+                    <span class="section-tag reveal-up">// 003</span>
+                    <h2 class="about-title reveal-up" style="--delay: 0.1s">
+                        Our <span class="gold">Story</span>
+                    </h2>
+                    <div class="gold-line reveal-up" style="--delay: 0.2s"></div>
+                </div>
+                <div class="about-right">
+                    <p class="about-text reveal-up" style="--delay: 0.3s">
+                        Chaos is Culture is a premium clothing brand that represents identity, boldness, and modern street luxury.
+                    </p>
+                    <p class="about-text reveal-up" style="--delay: 0.45s">
+                        We believe fashion is more than clothing — it is culture, expression, and controlled chaos.
+                    </p>
+                    <div class="about-stats reveal-up" style="--delay: 0.6s">
+                        <div class="stat">
+                            <span class="stat-number" data-target="10">0</span><span class="stat-suffix">+</span>
+                            <span class="stat-label">Products</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-target="4">0</span><span class="stat-suffix">K+</span>
+                            <span class="stat-label">Community</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-target="3">0</span>
+                            <span class="stat-label">Collections</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ CONTACT ═══════════════════ -->
+    <section id="contact">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag reveal-up">// 004</span>
+                <h2 class="section-title reveal-up" style="--delay: 0.1s">Get in Touch</h2>
+                <p class="section-subtitle reveal-up" style="--delay: 0.2s">We'd love to hear from you</p>
+                <div class="gold-line reveal-up" style="--delay: 0.3s"></div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item reveal-up" style="--delay: 0.1s">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 4L12 13 2 4"/></svg>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>hello@chaosisculture.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item reveal-up" style="--delay: 0.2s">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                        </div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+1 (555) 000-CHAOS</p>
+                        </div>
+                    </div>
+                    <div class="contact-item reveal-up" style="--delay: 0.3s">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </div>
+                        <div>
+                            <h4>Instagram</h4>
+                            <p>@chaosisculture</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group reveal-up" style="--delay: 0.15s">
+                        <input type="text" id="name" required placeholder=" ">
+                        <label for="name">Your Name</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <div class="form-group reveal-up" style="--delay: 0.25s">
+                        <input type="email" id="email" required placeholder=" ">
+                        <label for="email">Email Address</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <div class="form-group reveal-up" style="--delay: 0.35s">
+                        <textarea id="message" rows="4" required placeholder=" "></textarea>
+                        <label for="message">Your Message</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <button type="submit" class="btn btn-primary reveal-up" style="--delay: 0.45s">
+                        <span>Send Message</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ FOOTER ═══════════════════ -->
+    <footer id="footer">
+        <div class="footer-top reveal-up">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <span class="logo-chaos">CHAOS</span>
+                    <span class="logo-sep">is</span>
+                    <span class="logo-culture">CULTURE</span>
+                </div>
+                <p class="footer-tagline">Wear the Culture. Become the Chaos.</p>
+            </div>
+            <div class="footer-links-grid">
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <a href="#shop">Formal Wear</a>
+                    <a href="#shop">Hoodies</a>
+                    <a href="#shop">Essentials</a>
+                    <a href="#shop">New Arrivals</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <a href="#about">About Us</a>
+                    <a href="#contact">Contact</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Press</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Social</h4>
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter / X</a>
+                    <a href="#">TikTok</a>
+                    <a href="#">Pinterest</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom reveal-up" style="--delay: 0.2s">
+            <p>&copy; 2024 Chaos is Culture. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Shipping</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ═══════════════════ CART DRAWER ═══════════════════ -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="cart-close" id="cartClose">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="cart-empty">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                <p>Your cart is empty</p>
+            </div>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display:none;">
+            <div class="cart-total">
+                <span>Total</span>
+                <span id="cartTotal">$0.00</span>
+            </div>
+            <button class="btn btn-primary full-width">
+                <span>Checkout</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- ═══════════════════ NOTIFICATION ═══════════════════ -->
+    <div class="notification" id="notification">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+        <span id="notificationText">Added to cart</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
